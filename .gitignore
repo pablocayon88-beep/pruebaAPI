@@ -1,0 +1,6 @@
+.env
+partidas_ranked.db
+partidas_ranked.db-wal
+partidas_ranked.db-shm
+partidas_ranked_export.csv
+estado_extractor*.json
